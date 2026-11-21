@@ -1,0 +1,66 @@
+#main{
+    width: 100%;
+    background-color: rgb(247, 247, 247);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 100px;
+}
+
+.textssssss{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 75px;
+}
+
+.hh{
+    color: blue;
+    width: 300px;
+}
+
+.p{
+    width: 600px;
+}
+
+.hhh{
+    background-color: red;
+    color: white;
+    border-radius: 25px;
+    padding: 13px 30px;
+}
+
+.Mr{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 100px;
+    gap: 400px;
+}
+
+.imgggg{
+    width: 500px;
+}
+
+.nkarner{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.menues{
+    color: rgb(18, 18, 252);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.productss{
+    
+}
+
+.productt{
+    
+}

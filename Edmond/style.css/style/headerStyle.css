@@ -54,3 +54,20 @@
 .h{
     color: red;
 }
+
+
+
+
+
+
+
+
+@media(max-width:1036px){
+    header .nav{
+        order: 1;
+    }
+    header{
+        flex-wrap: wrap;
+        width: auto;
+    }
+}
