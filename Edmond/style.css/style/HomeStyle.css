@@ -1,11 +1,20 @@
 #main{
     width: 100%;
-    background-color: rgb(247, 247, 247);
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     padding: 100px;
+}
+
+.Mr{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    width: 100%;
+    padding: 100px;
+    gap: 100px;
 }
 
 .textssssss{
@@ -31,15 +40,6 @@
     padding: 13px 30px;
 }
 
-.Mr{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    width: 100%;
-    padding: 100px;
-    gap: 400px;
-}
-
 .imgggg{
     width: 500px;
 }
@@ -58,9 +58,16 @@
 }
 
 .productss{
-    
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-auto-rows: 350px;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
 }
 
-.productt{
-    
+.productt img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }

@@ -50,7 +50,14 @@
     padding: 100px;
 }
 
-
+.bg-img{
+    position: fixed;
+    z-index: -1;
+    top: 0;
+    bottom: 0;
+    object-fit: cover;
+    width: 100%;
+}
 
 
 
