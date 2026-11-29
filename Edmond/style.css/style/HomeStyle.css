@@ -4,7 +4,12 @@
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    padding: 100px;
+}
+
+.images{
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
 }
 
 .Mr{
@@ -13,7 +18,7 @@
     align-items: center;
     position: relative;
     width: 100%;
-    padding: 100px;
+    padding: 100px 0px;
     gap: 100px;
 }
 
@@ -45,6 +50,8 @@
 }
 
 .nkarner{
+    width: 100%;
+    background-color: white;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -57,7 +64,7 @@
     align-items: center;
 }
 
-.productss{
+.productss{ 
     display: grid;
     grid-template-columns: repeat(4,1fr);
     grid-auto-rows: 350px;
@@ -70,4 +77,46 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
+}
+
+.textt{
+    display: flex;
+    padding: 100px;
+}
+
+.texttt{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 25px;
+}
+
+.hhhh{
+    color: blue;
+}
+
+.p{
+    width: 500px;
+}
+
+.hhhhh{
+    background-color: red;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 40px;
+}
+
+.imagess{
+    width: 700px;
+    height: 400px;
+    object-fit: cover;
+}
+
+.footer-img{
+    width: 100%;
+}
+
+.footer-img img{
+    width: 100%;
 }

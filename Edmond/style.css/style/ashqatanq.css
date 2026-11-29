@@ -1,0 +1,27 @@
+.asqatanqs{
+    width: 100%;
+    height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.content{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    width: 400px;
+    height: 200px;
+}
+
+.content img{
+    position: absolute;
+
+    width: 100%;
+    object-fit: cover;
+}
+
+.hhhhhh{
+    color: white;
+}
