@@ -18,10 +18,62 @@
 .content img{
     position: absolute;
 
-    width: 100%;
+    width: 100%; 
     object-fit: cover;
 }
 
 .hhhhhh{
     color: white;
+}
+
+.meneger{
+    background-color: white;
+    display: flex;
+    align-items: center;
+    gap: 100px;
+    padding: 75px;
+}
+
+.imgs{
+    width: 800px;
+}
+
+.textttt{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 25px;
+}
+
+.hhhhhhh{
+    color: blue;
+}
+
+.p{
+    color: red;
+}
+
+.knopka{
+    background-color: red;
+    color: white;
+    padding: 10px 30px;
+    border-radius: 30px;
+}
+
+.textts{
+    background-color: white;
+    display: flex;
+    padding: 75px;
+    gap: 50px;
+}
+
+.imggs{
+    width: 800px;
+}
+
+.texttts{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 25px;
 }
