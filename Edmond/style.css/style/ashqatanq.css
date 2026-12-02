@@ -17,7 +17,6 @@
 
 .content img{
     position: absolute;
-
     width: 100%; 
     object-fit: cover;
 }
@@ -76,4 +75,9 @@
     flex-direction: column;
     justify-content: center;
     gap: 25px;
+}
+
+.textttts{
+    background-color: white;
+    display: flex;
 }
