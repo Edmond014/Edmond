@@ -52,6 +52,13 @@
     color: red;
 }
 
+.hsss{
+    background-color: red;
+    color: white;
+    padding: 10px 30px;
+    border-radius: 25px;
+}
+
 .knopka{
     background-color: red;
     color: white;
@@ -74,12 +81,34 @@
     display: flex;
     flex-direction: column;
     justify-content: center;
+    align-items: flex-start;
     gap: 25px;
 }
 
 .textttts{
     background-color: white;
+    display: flex;
     position: relative;
+    padding: 75px;
+}
+
+.textst{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 25px;
+}
+
+.hhhhhhhh{
+    color: blue;
+}
+
+.hhhhhhhhh{
+    color: red;
+}
+
+.imagges{
+    width: 800px;
 }
 
 .qorovaj{

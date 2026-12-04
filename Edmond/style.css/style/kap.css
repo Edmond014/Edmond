@@ -39,14 +39,14 @@
 }
 
 .adres-cont{
-    background-color: white;
     display: flex;
     align-items: center;
     flex-direction: column;
-    background-image: url("https://static.ucraft.net/fs/ucraft/userFiles/mrgyros/images/r1149-gq.webp?v=1584129149");
+    position: relative;
+    /* background-image: url("https://static.ucraft.net/fs/ucraft/userFiles/mrgyros/images/r1149-gq.webp?v=1584129149");
     background-size: cover;
     background-repeat: no-repeat;
-    background-position: center;
+    background-position: center; */
 }
 
 .adres-cont .adres{
@@ -59,11 +59,9 @@
 
 
 .contactt{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 250px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 50px;
 }
 
 .i{
@@ -76,4 +74,12 @@
 
 .street{
     color: black;
+}
+
+.hetevi-fon{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    object-fit: cover;
+    z-index: -1;
 }
