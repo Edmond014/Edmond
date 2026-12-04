@@ -54,4 +54,26 @@
     display: flex;
     flex-direction: column;
     justify-content: center;
+    
+}
+
+
+.contactt{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 250px;
+}
+
+.i{
+    color: red;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+}
+
+.street{
+    color: black;
 }
