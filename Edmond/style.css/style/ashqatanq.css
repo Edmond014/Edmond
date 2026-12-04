@@ -79,5 +79,10 @@
 
 .textttts{
     background-color: white;
+    position: relative;
+}
+
+.qorovaj{
     display: flex;
+    position: absolute;
 }
